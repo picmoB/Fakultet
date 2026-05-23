@@ -8,4 +8,9 @@ public abstract class Osoba implements Comparable<Osoba> {
         this.prezime = prezime;
         this.godina = godina;
     }
+
+    @Override
+    public int compareTo(Osoba o) {
+        return Double.valueOf(godina).compareTo(Double.valueOf(o.godina));
+    }
 }

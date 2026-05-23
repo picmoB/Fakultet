@@ -12,9 +12,4 @@ public class Student extends Osoba {
     public String toString() {
         return "Pozdrav, ja sam " + ime + " " + prezime + " i imam " + godina + ". Ja sam student s brojem indexa " + studentID + " na " + godinaStudija + ". godini.";
     }
-
-    @Override
-    public int compareTo(Osoba o) {
-        return 0;
-    }
 }

@@ -12,9 +12,4 @@ public class Profesor extends Osoba {
     public String toString() {
         return  "Pozdrav, ja sam " + ime + " " + prezime + " i imam " + godina + ". Predajem " + predmet + ", a plaća mi je " + placa + ".";
     }
-
-    @Override
-    public int compareTo(Osoba o) {
-        return 0;
-    }
 }
